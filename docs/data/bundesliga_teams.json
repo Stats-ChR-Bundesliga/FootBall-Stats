@@ -17,7 +17,7 @@
     "shots": 13.1,
     "shots_on_target": 4.6,
     "yellow_cards": 2.1,
-    "matches": 112
+    "matches": 113
   },
   {
     "team": "1899 Hoffenheim",
@@ -47,7 +47,7 @@
     "shots": 19.1,
     "shots_on_target": 7.8,
     "yellow_cards": 1.6,
-    "matches": 146
+    "matches": 147
   },
   {
     "team": "Borussia Dortmund",
@@ -72,12 +72,12 @@
   {
     "team": "Eintracht Frankfurt",
     "corners": 5.0,
-    "fouls": 10.9,
+    "fouls": 10.8,
     "offside": 1.7,
     "shots": 12.7,
     "shots_on_target": 4.7,
     "yellow_cards": 2.0,
-    "matches": 146
+    "matches": 147
   },
   {
     "team": "FC Augsburg",
@@ -92,12 +92,12 @@
   {
     "team": "FC Schalke 04",
     "corners": 4.6,
-    "fouls": 12.0,
+    "fouls": 11.9,
     "offside": 2.1,
-    "shots": 12.4,
+    "shots": 12.3,
     "shots_on_target": 3.8,
-    "yellow_cards": 1.8,
-    "matches": 44
+    "yellow_cards": 1.9,
+    "matches": 45
   },
   {
     "team": "FC St. Pauli",
@@ -112,12 +112,12 @@
   {
     "team": "FSV Mainz 05",
     "corners": 5.0,
-    "fouls": 12.8,
+    "fouls": 12.7,
     "offside": 2.2,
     "shots": 12.9,
     "shots_on_target": 4.4,
     "yellow_cards": 2.3,
-    "matches": 146
+    "matches": 147
   },
   {
     "team": "Fortuna Dusseldorf",
@@ -132,12 +132,12 @@
   {
     "team": "Hamburger SV",
     "corners": 3.9,
-    "fouls": 12.0,
+    "fouls": 12.1,
     "offside": 1.8,
     "shots": 12.1,
     "shots_on_target": 4.3,
     "yellow_cards": 2.3,
-    "matches": 46
+    "matches": 47
   },
   {
     "team": "Hertha Berlin",
@@ -181,13 +181,13 @@
   },
   {
     "team": "SC Paderborn 07",
-    "corners": 4.1,
-    "fouls": 11.1,
-    "offside": 1.2,
-    "shots": 12.0,
-    "shots_on_target": 3.0,
-    "yellow_cards": 1.5,
-    "matches": 11
+    "corners": 3.9,
+    "fouls": 10.8,
+    "offside": 1.5,
+    "shots": 13.0,
+    "shots_on_target": 3.7,
+    "yellow_cards": 1.4,
+    "matches": 12
   },
   {
     "team": "SV Darmstadt 98",
@@ -201,13 +201,13 @@
   },
   {
     "team": "SV Elversberg",
-    "corners": 4.2,
-    "fouls": 11.9,
-    "offside": 1.9,
-    "shots": 11.0,
-    "shots_on_target": 4.2,
+    "corners": 4.7,
+    "fouls": 11.8,
+    "offside": 1.8,
+    "shots": 12.0,
+    "shots_on_target": 4.3,
     "yellow_cards": 1.3,
-    "matches": 12
+    "matches": 13
   },
   {
     "team": "Union Berlin",
@@ -217,17 +217,17 @@
     "shots": 11.9,
     "shots_on_target": 3.8,
     "yellow_cards": 2.1,
-    "matches": 146
+    "matches": 147
   },
   {
     "team": "VfB Stuttgart",
     "corners": 5.2,
-    "fouls": 10.0,
+    "fouls": 10.1,
     "offside": 1.8,
     "shots": 14.7,
     "shots_on_target": 5.6,
     "yellow_cards": 2.0,
-    "matches": 148
+    "matches": 149
   },
   {
     "team": "VfL Bochum",

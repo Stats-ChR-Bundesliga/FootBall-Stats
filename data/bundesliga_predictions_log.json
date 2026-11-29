@@ -1929,7 +1929,23 @@
       "offside": 4.0,
       "yellow_cards": 4.9
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 27.0,
+      "shots_on_target": 10.0,
+      "fouls": 22.0,
+      "corners": 10.0,
+      "offside": 3.0,
+      "yellow_cards": 3.0
+    },
+    "errors": {
+      "shots": -3.1,
+      "shots_on_target": -2.0,
+      "fouls": 3.1,
+      "corners": -1.4,
+      "offside": 1.0,
+      "yellow_cards": 1.9
+    }
   },
   {
     "home_team": "Hamburger SV",
@@ -1943,7 +1959,23 @@
       "offside": 3.8,
       "yellow_cards": 4.6
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 20.0,
+      "shots_on_target": 3.0,
+      "fouls": 23.0,
+      "corners": 8.0,
+      "offside": 3.0,
+      "yellow_cards": 3.0
+    },
+    "errors": {
+      "shots": 12.0,
+      "shots_on_target": 7.8,
+      "fouls": 1.0,
+      "corners": 2.4,
+      "offside": 0.8,
+      "yellow_cards": 1.6
+    }
   },
   {
     "home_team": "SC Paderborn 07",
@@ -1957,7 +1989,23 @@
       "offside": 3.4,
       "yellow_cards": 3.1
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 32.0,
+      "shots_on_target": 14.0,
+      "fouls": 15.0,
+      "corners": 5.0,
+      "offside": 7.0,
+      "yellow_cards": 2.0
+    },
+    "errors": {
+      "shots": -5.3,
+      "shots_on_target": -6.0,
+      "fouls": 8.4,
+      "corners": 4.4,
+      "offside": -3.6,
+      "yellow_cards": 1.1
+    }
   },
   {
     "home_team": "1. FC Köln",
@@ -1971,7 +2019,23 @@
       "offside": 3.9,
       "yellow_cards": 3.7
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 43.0,
+      "shots_on_target": 12.0,
+      "fouls": 15.0,
+      "corners": 15.0,
+      "offside": 2.0,
+      "yellow_cards": 2.0
+    },
+    "errors": {
+      "shots": -16.6,
+      "shots_on_target": -2.9,
+      "fouls": 8.1,
+      "corners": -5.1,
+      "offside": 1.9,
+      "yellow_cards": 1.7
+    }
   },
   {
     "home_team": "VfB Stuttgart",
@@ -1985,7 +2049,23 @@
       "offside": 3.7,
       "yellow_cards": 4.5
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 39.0,
+      "shots_on_target": 12.0,
+      "fouls": 22.0,
+      "corners": 14.0,
+      "offside": 2.0,
+      "yellow_cards": 5.0
+    },
+    "errors": {
+      "shots": -10.7,
+      "shots_on_target": -1.5,
+      "fouls": 2.2,
+      "corners": -3.5,
+      "offside": 1.7,
+      "yellow_cards": -0.5
+    }
   },
   {
     "home_team": "SC Freiburg",
