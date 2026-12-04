@@ -990,7 +990,7 @@
     "home_team": "FC Schalke 04",
     "away_team": "Borussia Dortmund",
     "date": "2026-12-06",
-    "referee": null,
+    "referee": "Sven Jablonski",
     "home_elo": 1320,
     "away_elo": 1750,
     "p_home_win": 0.066,
@@ -1007,7 +1007,7 @@
     "components": {
       "shots": {
         "home_form": 10.166666666666666,
-        "away_form": 15.25,
+        "away_form": 15.375,
         "home_form_n": 8,
         "away_form_n": 10,
         "home_own": 13.181818181818182,
@@ -1018,8 +1018,8 @@
         "away_opp": 13.727272727272727,
         "home_opp_n": 73,
         "away_opp_n": 22,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 17.5,
+        "referee_n": 6,
         "is_referee_boosted": false
       },
       "shots_on_target": {
@@ -1035,8 +1035,8 @@
         "away_opp": 5.409090909090909,
         "home_opp_n": 73,
         "away_opp_n": 22,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 6.333333333333333,
+        "referee_n": 6,
         "is_referee_boosted": false
       },
       "fouls": {
@@ -1052,8 +1052,8 @@
         "away_opp": 12.909090909090908,
         "home_opp_n": 73,
         "away_opp_n": 22,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 9.5,
+        "referee_n": 6,
         "is_referee_boosted": true
       },
       "corners": {
@@ -1069,8 +1069,8 @@
         "away_opp": 5.590909090909091,
         "home_opp_n": 73,
         "away_opp_n": 22,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 6.0,
+        "referee_n": 6,
         "is_referee_boosted": false
       },
       "offside": {
@@ -1086,8 +1086,8 @@
         "away_opp": 2.0,
         "home_opp_n": 73,
         "away_opp_n": 22,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 2.0,
+        "referee_n": 6,
         "is_referee_boosted": false
       },
       "yellow_cards": {
@@ -1103,35 +1103,35 @@
         "away_opp": 2.1904761904761907,
         "home_opp_n": 70,
         "away_opp_n": 21,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 1.0,
+        "referee_n": 6,
         "is_referee_boosted": true
       }
     },
-    "home_shots": 8.8,
-    "away_shots": 17.4,
-    "total_shots": 26.2,
-    "home_shots_on_target": 2.8,
-    "away_shots_on_target": 6.1,
-    "total_shots_on_target": 8.9,
-    "home_fouls": 13.8,
-    "away_fouls": 10.8,
-    "total_fouls": 24.6,
-    "home_corners": 3.3,
-    "away_corners": 6.4,
-    "total_corners": 9.7,
-    "home_offside": 1.8741438356164382,
-    "away_offside": 1.9777397260273972,
+    "home_shots": 9.6,
+    "away_shots": 18.4,
+    "total_shots": 28.0,
+    "home_shots_on_target": 3.1,
+    "away_shots_on_target": 6.5,
+    "total_shots_on_target": 9.6,
+    "home_fouls": 13.2,
+    "away_fouls": 10.4,
+    "total_fouls": 23.6,
+    "home_corners": 3.5,
+    "away_corners": 6.7,
+    "total_corners": 10.2,
+    "home_offside": 1.8993150684931508,
+    "away_offside": 1.982191780821918,
     "total_offside": 3.9,
-    "home_yellow_cards": 2.6,
-    "away_yellow_cards": 1.7,
-    "total_yellow_cards": 4.3
+    "home_yellow_cards": 2.3,
+    "away_yellow_cards": 1.5,
+    "total_yellow_cards": 3.8
   },
   {
     "home_team": "SV Elversberg",
     "away_team": "VfB Stuttgart",
     "date": "2026-12-06",
-    "referee": null,
+    "referee": "Max Burda",
     "home_elo": 1365,
     "away_elo": 1675,
     "p_home_win": 0.137,
@@ -1159,8 +1159,8 @@
         "away_opp": 18.0,
         "home_opp_n": 75,
         "away_opp_n": 6,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 16.666666666666668,
+        "referee_n": 6,
         "is_referee_boosted": false
       },
       "shots_on_target": {
@@ -1176,8 +1176,8 @@
         "away_opp": 4.166666666666667,
         "home_opp_n": 75,
         "away_opp_n": 6,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 5.5,
+        "referee_n": 6,
         "is_referee_boosted": false
       },
       "fouls": {
@@ -1193,8 +1193,8 @@
         "away_opp": 13.0,
         "home_opp_n": 75,
         "away_opp_n": 6,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 12.666666666666666,
+        "referee_n": 6,
         "is_referee_boosted": true
       },
       "corners": {
@@ -1210,8 +1210,8 @@
         "away_opp": 6.666666666666667,
         "home_opp_n": 75,
         "away_opp_n": 6,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 5.166666666666667,
+        "referee_n": 6,
         "is_referee_boosted": false
       },
       "offside": {
@@ -1227,8 +1227,8 @@
         "away_opp": 1.3333333333333333,
         "home_opp_n": 72,
         "away_opp_n": 6,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 2.0,
+        "referee_n": 6,
         "is_referee_boosted": false
       },
       "yellow_cards": {
@@ -1244,28 +1244,28 @@
         "away_opp": 2.25,
         "home_opp_n": 72,
         "away_opp_n": 6,
-        "referee": null,
-        "referee_n": 0,
+        "referee": 1.5,
+        "referee_n": 6,
         "is_referee_boosted": true
       }
     },
-    "home_shots": 10.6,
-    "away_shots": 17.9,
-    "total_shots": 28.5,
-    "home_shots_on_target": 3.5,
-    "away_shots_on_target": 5.7,
-    "total_shots_on_target": 9.2,
-    "home_fouls": 13.5,
-    "away_fouls": 11.8,
-    "total_fouls": 25.3,
+    "home_shots": 11.2,
+    "away_shots": 18.3,
+    "total_shots": 29.5,
+    "home_shots_on_target": 3.7,
+    "away_shots_on_target": 5.9,
+    "total_shots_on_target": 9.6,
+    "home_fouls": 13.8,
+    "away_fouls": 12.0,
+    "total_fouls": 25.8,
     "home_corners": 4.1,
     "away_corners": 6.5,
     "total_corners": 10.6,
-    "home_offside": 1.6395089285714284,
-    "away_offside": 1.454737103174603,
-    "total_offside": 3.1,
+    "home_offside": 1.7116071428571429,
+    "away_offside": 1.5637896825396824,
+    "total_offside": 3.3,
     "home_yellow_cards": 2.0,
-    "away_yellow_cards": 2.0,
-    "total_yellow_cards": 4.0
+    "away_yellow_cards": 1.9,
+    "total_yellow_cards": 3.9
   }
 ]
