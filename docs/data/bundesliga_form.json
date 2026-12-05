@@ -41,11 +41,11 @@
   },
   {
     "team": "Bayern München",
-    "corners": 7.8,
-    "fouls": 9.5,
+    "corners": 7.2,
+    "fouls": 8.8,
     "offside": 2.2,
-    "shots": 22.2,
-    "shots_on_target": 7.5,
+    "shots": 23.2,
+    "shots_on_target": 7.9,
     "yellow_cards": 0.9,
     "matches": 10
   },
@@ -181,12 +181,12 @@
   },
   {
     "team": "SC Paderborn 07",
-    "corners": 4.4,
-    "fouls": 10.1,
-    "offside": 1.5,
-    "shots": 14.0,
-    "shots_on_target": 4.0,
-    "yellow_cards": 1.0,
+    "corners": 4.2,
+    "fouls": 9.2,
+    "offside": 1.4,
+    "shots": 14.5,
+    "shots_on_target": 4.4,
+    "yellow_cards": 0.8,
     "matches": 10
   },
   {

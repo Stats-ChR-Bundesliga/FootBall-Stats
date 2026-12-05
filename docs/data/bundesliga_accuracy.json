@@ -1,67 +1,37 @@
 {
   "summary": {
     "shots": {
-      "samples": 72,
-      "mean_absolute_error": 6.32,
-      "bias": -1.44
+      "samples": 73,
+      "mean_absolute_error": 6.37,
+      "bias": -1.56
     },
     "shots_on_target": {
-      "samples": 72,
+      "samples": 73,
       "mean_absolute_error": 3.45,
-      "bias": -0.11
+      "bias": -0.16
     },
     "fouls": {
-      "samples": 72,
-      "mean_absolute_error": 3.93,
-      "bias": 1.78
+      "samples": 73,
+      "mean_absolute_error": 4.0,
+      "bias": 1.88
     },
     "corners": {
-      "samples": 72,
-      "mean_absolute_error": 2.61,
-      "bias": 0.29
+      "samples": 73,
+      "mean_absolute_error": 2.59,
+      "bias": 0.27
     },
     "offside": {
-      "samples": 71,
-      "mean_absolute_error": 1.65,
-      "bias": -0.03
+      "samples": 72,
+      "mean_absolute_error": 1.66,
+      "bias": 0.01
     },
     "yellow_cards": {
-      "samples": 72,
-      "mean_absolute_error": 1.51,
+      "samples": 73,
+      "mean_absolute_error": 1.5,
       "bias": 0.83
     }
   },
   "recent": [
-    {
-      "home_team": "SC Freiburg",
-      "away_team": "Union Berlin",
-      "date": "2026-11-08",
-      "predicted": {
-        "shots": 26.1,
-        "shots_on_target": 8.2,
-        "fouls": 22.8,
-        "corners": 8.8,
-        "offside": 3.4,
-        "yellow_cards": 4.5
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 24.0,
-        "shots_on_target": 9.0,
-        "fouls": 27.0,
-        "corners": 6.0,
-        "offside": 3.0,
-        "yellow_cards": 4.0
-      },
-      "errors": {
-        "shots": 2.1,
-        "shots_on_target": -0.8,
-        "fouls": -4.2,
-        "corners": 2.8,
-        "offside": 0.4,
-        "yellow_cards": 0.5
-      }
-    },
     {
       "home_team": "1899 Hoffenheim",
       "away_team": "FC Schalke 04",
@@ -630,6 +600,36 @@
         "corners": 4.6,
         "offside": -0.3,
         "yellow_cards": 1.4
+      }
+    },
+    {
+      "home_team": "Bayern München",
+      "away_team": "SC Paderborn 07",
+      "date": "2026-12-04",
+      "predicted": {
+        "shots": 30.9,
+        "shots_on_target": 10.6,
+        "fouls": 22.4,
+        "corners": 9.8,
+        "offside": 3.7,
+        "yellow_cards": 3.5
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 41.0,
+        "shots_on_target": 14.0,
+        "fouls": 13.0,
+        "corners": 11.0,
+        "offside": 1.0,
+        "yellow_cards": 3.0
+      },
+      "errors": {
+        "shots": -10.1,
+        "shots_on_target": -3.4,
+        "fouls": 9.4,
+        "corners": -1.2,
+        "offside": 2.7,
+        "yellow_cards": 0.5
       }
     }
   ]

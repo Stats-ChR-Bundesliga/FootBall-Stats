@@ -2169,7 +2169,23 @@
       "offside": 3.7,
       "yellow_cards": 3.5
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 41.0,
+      "shots_on_target": 14.0,
+      "fouls": 13.0,
+      "corners": 11.0,
+      "offside": 1.0,
+      "yellow_cards": 3.0
+    },
+    "errors": {
+      "shots": -10.1,
+      "shots_on_target": -3.4,
+      "fouls": 9.4,
+      "corners": -1.2,
+      "offside": 2.7,
+      "yellow_cards": 0.5
+    }
   },
   {
     "home_team": "SC Freiburg",

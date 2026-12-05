@@ -47,7 +47,7 @@
     "shots": 19.1,
     "shots_on_target": 7.8,
     "yellow_cards": 1.6,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "Borussia Dortmund",
@@ -182,12 +182,12 @@
   {
     "team": "SC Paderborn 07",
     "corners": 3.9,
-    "fouls": 10.8,
-    "offside": 1.5,
-    "shots": 13.0,
-    "shots_on_target": 3.7,
+    "fouls": 10.5,
+    "offside": 1.4,
+    "shots": 13.4,
+    "shots_on_target": 3.8,
     "yellow_cards": 1.4,
-    "matches": 12
+    "matches": 13
   },
   {
     "team": "SV Darmstadt 98",
