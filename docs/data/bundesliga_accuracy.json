@@ -1,217 +1,37 @@
 {
   "summary": {
     "shots": {
-      "samples": 73,
-      "mean_absolute_error": 6.37,
-      "bias": -1.56
+      "samples": 79,
+      "mean_absolute_error": 6.44,
+      "bias": -1.82
     },
     "shots_on_target": {
-      "samples": 73,
-      "mean_absolute_error": 3.45,
-      "bias": -0.16
+      "samples": 79,
+      "mean_absolute_error": 3.33,
+      "bias": -0.21
     },
     "fouls": {
-      "samples": 73,
-      "mean_absolute_error": 4.0,
-      "bias": 1.88
+      "samples": 79,
+      "mean_absolute_error": 3.93,
+      "bias": 1.97
     },
     "corners": {
-      "samples": 73,
+      "samples": 79,
       "mean_absolute_error": 2.59,
-      "bias": 0.27
+      "bias": 0.16
     },
     "offside": {
-      "samples": 72,
-      "mean_absolute_error": 1.66,
-      "bias": 0.01
+      "samples": 78,
+      "mean_absolute_error": 1.61,
+      "bias": 0.06
     },
     "yellow_cards": {
-      "samples": 73,
+      "samples": 79,
       "mean_absolute_error": 1.5,
-      "bias": 0.83
+      "bias": 0.88
     }
   },
   "recent": [
-    {
-      "home_team": "1899 Hoffenheim",
-      "away_team": "FC Schalke 04",
-      "date": "2026-11-08",
-      "predicted": {
-        "shots": 26.7,
-        "shots_on_target": 8.3,
-        "fouls": 26.9,
-        "corners": 10.4,
-        "offside": 4.3,
-        "yellow_cards": 5.0
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 38.0,
-        "shots_on_target": 13.0,
-        "fouls": 19.0,
-        "corners": 10.0,
-        "offside": 8.0,
-        "yellow_cards": 2.0
-      },
-      "errors": {
-        "shots": -11.3,
-        "shots_on_target": -4.7,
-        "fouls": 7.9,
-        "corners": 0.4,
-        "offside": -3.7,
-        "yellow_cards": 3.0
-      }
-    },
-    {
-      "home_team": "Bayern München",
-      "away_team": "1. FC Köln",
-      "date": "2026-11-20",
-      "predicted": {
-        "shots": 33.2,
-        "shots_on_target": 12.4,
-        "fouls": 22.6,
-        "corners": 11.8,
-        "offside": 3.6,
-        "yellow_cards": 4.5
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 24.0,
-        "shots_on_target": 5.0,
-        "fouls": 9.0,
-        "corners": 5.0,
-        "offside": 7.0,
-        "yellow_cards": 3.0
-      },
-      "errors": {
-        "shots": 9.2,
-        "shots_on_target": 7.4,
-        "fouls": 13.6,
-        "corners": 6.8,
-        "offside": -3.4,
-        "yellow_cards": 1.5
-      }
-    },
-    {
-      "home_team": "Borussia Mönchengladbach",
-      "away_team": "Borussia Dortmund",
-      "date": "2026-11-21",
-      "predicted": {
-        "shots": 27.6,
-        "shots_on_target": 9.9,
-        "fouls": 24.8,
-        "corners": 9.7,
-        "offside": 3.0,
-        "yellow_cards": 5.0
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 24.0,
-        "shots_on_target": 7.0,
-        "fouls": 23.0,
-        "corners": 14.0,
-        "offside": 2.0,
-        "yellow_cards": 3.0
-      },
-      "errors": {
-        "shots": 3.6,
-        "shots_on_target": 2.9,
-        "fouls": 1.8,
-        "corners": -4.3,
-        "offside": 1.0,
-        "yellow_cards": 2.0
-      }
-    },
-    {
-      "home_team": "Bayer Leverkusen",
-      "away_team": "SC Paderborn 07",
-      "date": "2026-11-21",
-      "predicted": {
-        "shots": 28.8,
-        "shots_on_target": 10.3,
-        "fouls": 24.1,
-        "corners": 10.7,
-        "offside": 2.9,
-        "yellow_cards": 4.7
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 28.0,
-        "shots_on_target": 11.0,
-        "fouls": 17.0,
-        "corners": 11.0,
-        "offside": 1.0,
-        "yellow_cards": 1.0
-      },
-      "errors": {
-        "shots": 0.8,
-        "shots_on_target": -0.7,
-        "fouls": 7.1,
-        "corners": -0.3,
-        "offside": 1.9,
-        "yellow_cards": 3.7
-      }
-    },
-    {
-      "home_team": "Eintracht Frankfurt",
-      "away_team": "1899 Hoffenheim",
-      "date": "2026-11-21",
-      "predicted": {
-        "shots": 28.1,
-        "shots_on_target": 9.8,
-        "fouls": 24.2,
-        "corners": 10.7,
-        "offside": 4.0,
-        "yellow_cards": 4.5
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 37.0,
-        "shots_on_target": 10.0,
-        "fouls": 23.0,
-        "corners": 14.0,
-        "offside": 6.0,
-        "yellow_cards": 3.0
-      },
-      "errors": {
-        "shots": -8.9,
-        "shots_on_target": -0.2,
-        "fouls": 1.2,
-        "corners": -3.3,
-        "offside": -2.0,
-        "yellow_cards": 1.5
-      }
-    },
-    {
-      "home_team": "Union Berlin",
-      "away_team": "RB Leipzig",
-      "date": "2026-11-21",
-      "predicted": {
-        "shots": 25.2,
-        "shots_on_target": 8.5,
-        "fouls": 23.9,
-        "corners": 8.4,
-        "offside": 4.0,
-        "yellow_cards": 4.4
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 46.0,
-        "shots_on_target": 18.0,
-        "fouls": 22.0,
-        "corners": 12.0,
-        "offside": 3.0,
-        "yellow_cards": 4.0
-      },
-      "errors": {
-        "shots": -20.8,
-        "shots_on_target": -9.5,
-        "fouls": 1.9,
-        "corners": -3.6,
-        "offside": 1.0,
-        "yellow_cards": 0.4
-      }
-    },
     {
       "home_team": "SV Elversberg",
       "away_team": "SC Freiburg",
@@ -630,6 +450,186 @@
         "corners": -1.2,
         "offside": 2.7,
         "yellow_cards": 0.5
+      }
+    },
+    {
+      "home_team": "SC Freiburg",
+      "away_team": "1899 Hoffenheim",
+      "date": "2026-12-05",
+      "predicted": {
+        "shots": 27.9,
+        "shots_on_target": 8.9,
+        "fouls": 23.2,
+        "corners": 10.0,
+        "offside": 3.7,
+        "yellow_cards": 4.1
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 26.0,
+        "shots_on_target": 9.0,
+        "fouls": 21.0,
+        "corners": 8.0,
+        "offside": 3.0,
+        "yellow_cards": 4.0
+      },
+      "errors": {
+        "shots": 1.9,
+        "shots_on_target": -0.1,
+        "fouls": 2.2,
+        "corners": 2.0,
+        "offside": 0.7,
+        "yellow_cards": 0.1
+      }
+    },
+    {
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Borussia Mönchengladbach",
+      "date": "2026-12-05",
+      "predicted": {
+        "shots": 29.5,
+        "shots_on_target": 11.1,
+        "fouls": 23.9,
+        "corners": 10.8,
+        "offside": 3.1,
+        "yellow_cards": 4.9
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 38.0,
+        "shots_on_target": 15.0,
+        "fouls": 20.0,
+        "corners": 16.0,
+        "offside": 3.0,
+        "yellow_cards": 2.0
+      },
+      "errors": {
+        "shots": -8.5,
+        "shots_on_target": -3.9,
+        "fouls": 3.9,
+        "corners": -5.2,
+        "offside": 0.1,
+        "yellow_cards": 2.9
+      }
+    },
+    {
+      "home_team": "FC Augsburg",
+      "away_team": "1. FC Köln",
+      "date": "2026-12-05",
+      "predicted": {
+        "shots": 29.1,
+        "shots_on_target": 10.4,
+        "fouls": 22.3,
+        "corners": 9.5,
+        "offside": 3.3,
+        "yellow_cards": 4.5
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 24.0,
+        "shots_on_target": 10.0,
+        "fouls": 16.0,
+        "corners": 9.0,
+        "offside": 3.0,
+        "yellow_cards": 4.0
+      },
+      "errors": {
+        "shots": 5.1,
+        "shots_on_target": 0.4,
+        "fouls": 6.3,
+        "corners": 0.5,
+        "offside": 0.3,
+        "yellow_cards": 0.5
+      }
+    },
+    {
+      "home_team": "RB Leipzig",
+      "away_team": "FSV Mainz 05",
+      "date": "2026-12-05",
+      "predicted": {
+        "shots": 27.3,
+        "shots_on_target": 11.0,
+        "fouls": 24.6,
+        "corners": 9.9,
+        "offside": 4.0,
+        "yellow_cards": 4.5
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 35.0,
+        "shots_on_target": 13.0,
+        "fouls": 25.0,
+        "corners": 12.0,
+        "offside": 5.0,
+        "yellow_cards": 2.0
+      },
+      "errors": {
+        "shots": -7.7,
+        "shots_on_target": -2.0,
+        "fouls": -0.4,
+        "corners": -2.1,
+        "offside": -1.0,
+        "yellow_cards": 2.5
+      }
+    },
+    {
+      "home_team": "Union Berlin",
+      "away_team": "Hamburger SV",
+      "date": "2026-12-05",
+      "predicted": {
+        "shots": 25.1,
+        "shots_on_target": 7.7,
+        "fouls": 25.3,
+        "corners": 8.7,
+        "offside": 3.5,
+        "yellow_cards": 4.7
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 36.0,
+        "shots_on_target": 10.0,
+        "fouls": 21.0,
+        "corners": 7.0,
+        "offside": 1.0,
+        "yellow_cards": 2.0
+      },
+      "errors": {
+        "shots": -10.9,
+        "shots_on_target": -2.3,
+        "fouls": 4.3,
+        "corners": 1.7,
+        "offside": 2.5,
+        "yellow_cards": 2.7
+      }
+    },
+    {
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "Werder Bremen",
+      "date": "2026-12-05",
+      "predicted": {
+        "shots": 29.4,
+        "shots_on_target": 11.0,
+        "fouls": 22.5,
+        "corners": 9.8,
+        "offside": 3.5,
+        "yellow_cards": 4.3
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 39.0,
+        "shots_on_target": 8.0,
+        "fouls": 21.0,
+        "corners": 14.0,
+        "offside": 2.0,
+        "yellow_cards": 4.0
+      },
+      "errors": {
+        "shots": -9.6,
+        "shots_on_target": 3.0,
+        "fouls": 1.5,
+        "corners": -4.2,
+        "offside": 1.5,
+        "yellow_cards": 0.3
       }
     }
   ]

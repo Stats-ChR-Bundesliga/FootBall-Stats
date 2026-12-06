@@ -2199,7 +2199,23 @@
       "offside": 3.7,
       "yellow_cards": 4.1
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 26.0,
+      "shots_on_target": 9.0,
+      "fouls": 21.0,
+      "corners": 8.0,
+      "offside": 3.0,
+      "yellow_cards": 4.0
+    },
+    "errors": {
+      "shots": 1.9,
+      "shots_on_target": -0.1,
+      "fouls": 2.2,
+      "corners": 2.0,
+      "offside": 0.7,
+      "yellow_cards": 0.1
+    }
   },
   {
     "home_team": "Bayer Leverkusen",
@@ -2213,7 +2229,23 @@
       "offside": 3.1,
       "yellow_cards": 4.9
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 38.0,
+      "shots_on_target": 15.0,
+      "fouls": 20.0,
+      "corners": 16.0,
+      "offside": 3.0,
+      "yellow_cards": 2.0
+    },
+    "errors": {
+      "shots": -8.5,
+      "shots_on_target": -3.9,
+      "fouls": 3.9,
+      "corners": -5.2,
+      "offside": 0.1,
+      "yellow_cards": 2.9
+    }
   },
   {
     "home_team": "FC Augsburg",
@@ -2227,7 +2259,23 @@
       "offside": 3.3,
       "yellow_cards": 4.5
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 24.0,
+      "shots_on_target": 10.0,
+      "fouls": 16.0,
+      "corners": 9.0,
+      "offside": 3.0,
+      "yellow_cards": 4.0
+    },
+    "errors": {
+      "shots": 5.1,
+      "shots_on_target": 0.4,
+      "fouls": 6.3,
+      "corners": 0.5,
+      "offside": 0.3,
+      "yellow_cards": 0.5
+    }
   },
   {
     "home_team": "RB Leipzig",
@@ -2241,7 +2289,23 @@
       "offside": 4.0,
       "yellow_cards": 4.5
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 35.0,
+      "shots_on_target": 13.0,
+      "fouls": 25.0,
+      "corners": 12.0,
+      "offside": 5.0,
+      "yellow_cards": 2.0
+    },
+    "errors": {
+      "shots": -7.7,
+      "shots_on_target": -2.0,
+      "fouls": -0.4,
+      "corners": -2.1,
+      "offside": -1.0,
+      "yellow_cards": 2.5
+    }
   },
   {
     "home_team": "Union Berlin",
@@ -2255,7 +2319,23 @@
       "offside": 3.5,
       "yellow_cards": 4.7
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 36.0,
+      "shots_on_target": 10.0,
+      "fouls": 21.0,
+      "corners": 7.0,
+      "offside": 1.0,
+      "yellow_cards": 2.0
+    },
+    "errors": {
+      "shots": -10.9,
+      "shots_on_target": -2.3,
+      "fouls": 4.3,
+      "corners": 1.7,
+      "offside": 2.5,
+      "yellow_cards": 2.7
+    }
   },
   {
     "home_team": "Eintracht Frankfurt",
@@ -2269,7 +2349,23 @@
       "offside": 3.5,
       "yellow_cards": 4.3
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 39.0,
+      "shots_on_target": 8.0,
+      "fouls": 21.0,
+      "corners": 14.0,
+      "offside": 2.0,
+      "yellow_cards": 4.0
+    },
+    "errors": {
+      "shots": -9.6,
+      "shots_on_target": 3.0,
+      "fouls": 1.5,
+      "corners": -4.2,
+      "offside": 1.5,
+      "yellow_cards": 0.3
+    }
   },
   {
     "home_team": "FC Schalke 04",

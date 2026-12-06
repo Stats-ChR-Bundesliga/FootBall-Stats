@@ -11,13 +11,13 @@
   },
   {
     "team": "1. FC Köln",
-    "corners": 5.4,
+    "corners": 5.3,
     "fouls": 10.7,
     "offside": 1.8,
     "shots": 13.1,
     "shots_on_target": 4.6,
     "yellow_cards": 2.1,
-    "matches": 113
+    "matches": 114
   },
   {
     "team": "1899 Hoffenheim",
@@ -27,17 +27,17 @@
     "shots": 13.5,
     "shots_on_target": 4.7,
     "yellow_cards": 2.3,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "Bayer Leverkusen",
-    "corners": 5.8,
+    "corners": 5.9,
     "fouls": 9.7,
     "offside": 1.7,
     "shots": 15.6,
     "shots_on_target": 5.8,
     "yellow_cards": 2.0,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "Bayern München",
@@ -61,23 +61,23 @@
   },
   {
     "team": "Borussia Mönchengladbach",
-    "corners": 4.6,
+    "corners": 4.5,
     "fouls": 10.5,
     "offside": 1.9,
-    "shots": 12.6,
+    "shots": 12.5,
     "shots_on_target": 4.7,
     "yellow_cards": 1.8,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "Eintracht Frankfurt",
-    "corners": 5.0,
+    "corners": 5.1,
     "fouls": 10.8,
     "offside": 1.7,
-    "shots": 12.7,
+    "shots": 12.8,
     "shots_on_target": 4.7,
     "yellow_cards": 2.0,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "FC Augsburg",
@@ -85,9 +85,9 @@
     "fouls": 11.7,
     "offside": 1.9,
     "shots": 12.5,
-    "shots_on_target": 4.0,
+    "shots_on_target": 4.1,
     "yellow_cards": 2.4,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "FC Schalke 04",
@@ -112,12 +112,12 @@
   {
     "team": "FSV Mainz 05",
     "corners": 5.0,
-    "fouls": 12.7,
+    "fouls": 12.8,
     "offside": 2.2,
-    "shots": 12.9,
-    "shots_on_target": 4.4,
+    "shots": 13.0,
+    "shots_on_target": 4.5,
     "yellow_cards": 2.3,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "Fortuna Dusseldorf",
@@ -136,8 +136,8 @@
     "offside": 1.8,
     "shots": 12.1,
     "shots_on_target": 4.3,
-    "yellow_cards": 2.3,
-    "matches": 47
+    "yellow_cards": 2.2,
+    "matches": 48
   },
   {
     "team": "Hertha Berlin",
@@ -167,7 +167,7 @@
     "shots": 14.9,
     "shots_on_target": 5.8,
     "yellow_cards": 1.8,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "SC Freiburg",
@@ -177,7 +177,7 @@
     "shots": 12.3,
     "shots_on_target": 4.5,
     "yellow_cards": 1.7,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "SC Paderborn 07",
@@ -214,10 +214,10 @@
     "corners": 4.6,
     "fouls": 12.3,
     "offside": 1.9,
-    "shots": 11.9,
+    "shots": 12.0,
     "shots_on_target": 3.8,
     "yellow_cards": 2.1,
-    "matches": 147
+    "matches": 148
   },
   {
     "team": "VfB Stuttgart",
@@ -257,6 +257,6 @@
     "shots": 12.5,
     "shots_on_target": 4.3,
     "yellow_cards": 2.2,
-    "matches": 147
+    "matches": 148
   }
 ]

@@ -91,9 +91,9 @@
   },
   {
     "referee_name": "Daniel Siebert",
-    "fouls": 23.0,
-    "yellow_cards": 4.0,
-    "matches": 3
+    "fouls": 23.5,
+    "yellow_cards": 3.5,
+    "matches": 4
   },
   {
     "referee_name": "Daniel Siebert, Germany",
@@ -187,9 +187,9 @@
   },
   {
     "referee_name": "Harm Osmers",
-    "fouls": 24.0,
-    "yellow_cards": 3.3,
-    "matches": 3
+    "fouls": 23.2,
+    "yellow_cards": 3.5,
+    "matches": 4
   },
   {
     "referee_name": "Harm Osmers, Germany",
@@ -314,8 +314,8 @@
   {
     "referee_name": "Robert Schroder",
     "fouls": 21.0,
-    "yellow_cards": 2.3,
-    "matches": 3
+    "yellow_cards": 2.2,
+    "matches": 4
   },
   {
     "referee_name": "Robert Schröder, Germany",
@@ -325,9 +325,9 @@
   },
   {
     "referee_name": "Robin Braun",
-    "fouls": 18.2,
-    "yellow_cards": 3.0,
-    "matches": 4
+    "fouls": 18.8,
+    "yellow_cards": 3.2,
+    "matches": 5
   },
   {
     "referee_name": "Robin Braun, Germany",
@@ -427,9 +427,9 @@
   },
   {
     "referee_name": "Tobias Reichel",
-    "fouls": 20.7,
-    "yellow_cards": 2.0,
-    "matches": 3
+    "fouls": 19.5,
+    "yellow_cards": 2.5,
+    "matches": 4
   },
   {
     "referee_name": "Tobias Reichel, Germany",
@@ -439,9 +439,9 @@
   },
   {
     "referee_name": "Tobias Stieler",
-    "fouls": 20.3,
-    "yellow_cards": 3.3,
-    "matches": 3
+    "fouls": 20.2,
+    "yellow_cards": 3.0,
+    "matches": 4
   },
   {
     "referee_name": "Tobias Stieler, Germany",
