@@ -1,97 +1,37 @@
 {
   "summary": {
     "shots": {
-      "samples": 79,
-      "mean_absolute_error": 6.44,
-      "bias": -1.82
+      "samples": 81,
+      "mean_absolute_error": 6.53,
+      "bias": -2.03
     },
     "shots_on_target": {
-      "samples": 79,
-      "mean_absolute_error": 3.33,
-      "bias": -0.21
+      "samples": 81,
+      "mean_absolute_error": 3.37,
+      "bias": -0.23
     },
     "fouls": {
-      "samples": 79,
-      "mean_absolute_error": 3.93,
-      "bias": 1.97
+      "samples": 81,
+      "mean_absolute_error": 3.97,
+      "bias": 2.06
     },
     "corners": {
-      "samples": 79,
-      "mean_absolute_error": 2.59,
-      "bias": 0.16
+      "samples": 81,
+      "mean_absolute_error": 2.6,
+      "bias": 0.17
     },
     "offside": {
-      "samples": 78,
-      "mean_absolute_error": 1.61,
-      "bias": 0.06
+      "samples": 80,
+      "mean_absolute_error": 1.62,
+      "bias": 0.0
     },
     "yellow_cards": {
-      "samples": 79,
-      "mean_absolute_error": 1.5,
+      "samples": 81,
+      "mean_absolute_error": 1.48,
       "bias": 0.88
     }
   },
   "recent": [
-    {
-      "home_team": "SV Elversberg",
-      "away_team": "SC Freiburg",
-      "date": "2026-11-21",
-      "predicted": {
-        "shots": 26.4,
-        "shots_on_target": 8.8,
-        "fouls": 23.4,
-        "corners": 9.5,
-        "offside": 2.8,
-        "yellow_cards": 3.8
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 19.0,
-        "shots_on_target": 3.0,
-        "fouls": 23.0,
-        "corners": 8.0,
-        "offside": 3.0,
-        "yellow_cards": 3.0
-      },
-      "errors": {
-        "shots": 7.4,
-        "shots_on_target": 5.8,
-        "fouls": 0.4,
-        "corners": 1.5,
-        "offside": -0.2,
-        "yellow_cards": 0.8
-      }
-    },
-    {
-      "home_team": "FC Schalke 04",
-      "away_team": "VfB Stuttgart",
-      "date": "2026-11-21",
-      "predicted": {
-        "shots": 26.6,
-        "shots_on_target": 8.9,
-        "fouls": 25.6,
-        "corners": 10.0,
-        "offside": 3.6,
-        "yellow_cards": 4.5
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 36.0,
-        "shots_on_target": 11.0,
-        "fouls": 20.0,
-        "corners": 9.0,
-        "offside": 4.0,
-        "yellow_cards": 1.0
-      },
-      "errors": {
-        "shots": -9.4,
-        "shots_on_target": -2.1,
-        "fouls": 5.6,
-        "corners": 1.0,
-        "offside": -0.4,
-        "yellow_cards": 3.5
-      }
-    },
     {
       "home_team": "FC Augsburg",
       "away_team": "FSV Mainz 05",
@@ -630,6 +570,66 @@
         "corners": -4.2,
         "offside": 1.5,
         "yellow_cards": 0.3
+      }
+    },
+    {
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Dortmund",
+      "date": "2026-12-06",
+      "predicted": {
+        "shots": 25.9,
+        "shots_on_target": 8.8,
+        "fouls": 25.0,
+        "corners": 9.4,
+        "offside": 3.7,
+        "yellow_cards": 4.6
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 30.0,
+        "shots_on_target": 5.0,
+        "fouls": 17.0,
+        "corners": 6.0,
+        "offside": 7.0,
+        "yellow_cards": 3.0
+      },
+      "errors": {
+        "shots": -4.1,
+        "shots_on_target": 3.8,
+        "fouls": 8.0,
+        "corners": 3.4,
+        "offside": -3.3,
+        "yellow_cards": 1.6
+      }
+    },
+    {
+      "home_team": "SV Elversberg",
+      "away_team": "VfB Stuttgart",
+      "date": "2026-12-06",
+      "predicted": {
+        "shots": 28.5,
+        "shots_on_target": 9.1,
+        "fouls": 25.1,
+        "corners": 10.6,
+        "offside": 3.0,
+        "yellow_cards": 4.0
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 45.0,
+        "shots_on_target": 15.0,
+        "fouls": 22.0,
+        "corners": 13.0,
+        "offside": 4.0,
+        "yellow_cards": 4.0
+      },
+      "errors": {
+        "shots": -16.5,
+        "shots_on_target": -5.9,
+        "fouls": 3.1,
+        "corners": -2.4,
+        "offside": -1.0,
+        "yellow_cards": 0.0
       }
     }
   ]

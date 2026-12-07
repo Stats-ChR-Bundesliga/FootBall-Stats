@@ -51,12 +51,12 @@
   },
   {
     "team": "Borussia Dortmund",
-    "corners": 5.1,
-    "fouls": 10.0,
-    "offside": 1.6,
-    "shots": 14.4,
-    "shots_on_target": 5.0,
-    "yellow_cards": 1.7,
+    "corners": 5.2,
+    "fouls": 10.4,
+    "offside": 1.8,
+    "shots": 14.9,
+    "shots_on_target": 4.8,
+    "yellow_cards": 1.5,
     "matches": 10
   },
   {
@@ -93,9 +93,9 @@
     "team": "FC Schalke 04",
     "corners": 3.6,
     "fouls": 10.4,
-    "offside": 2.0,
-    "shots": 11.2,
-    "shots_on_target": 2.9,
+    "offside": 2.1,
+    "shots": 12.5,
+    "shots_on_target": 3.1,
     "yellow_cards": 1.4,
     "matches": 10
   },
@@ -201,12 +201,12 @@
   },
   {
     "team": "SV Elversberg",
-    "corners": 4.6,
-    "fouls": 10.8,
-    "offside": 1.6,
-    "shots": 11.9,
+    "corners": 4.9,
+    "fouls": 11.1,
+    "offside": 1.9,
+    "shots": 13.1,
     "shots_on_target": 4.1,
-    "yellow_cards": 1.2,
+    "yellow_cards": 1.4,
     "matches": 10
   },
   {
@@ -221,12 +221,12 @@
   },
   {
     "team": "VfB Stuttgart",
-    "corners": 6.0,
-    "fouls": 9.5,
-    "offside": 1.1,
-    "shots": 16.6,
-    "shots_on_target": 5.6,
-    "yellow_cards": 1.0,
+    "corners": 5.8,
+    "fouls": 10.0,
+    "offside": 1.2,
+    "shots": 16.5,
+    "shots_on_target": 5.1,
+    "yellow_cards": 1.1,
     "matches": 10
   },
   {
