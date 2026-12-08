@@ -810,7 +810,7 @@
       },
       "yellow_cards": {
         "home_form": 1.8571428571428572,
-        "away_form": 1.875,
+        "away_form": 2.125,
         "home_form_n": 9,
         "away_form_n": 10,
         "home_own": 1.8098591549295775,
@@ -842,8 +842,8 @@
     "away_offside": 1.7046573359073358,
     "total_offside": 3.3,
     "home_yellow_cards": 1.8,
-    "away_yellow_cards": 2.1,
-    "total_yellow_cards": 3.9
+    "away_yellow_cards": 2.3,
+    "total_yellow_cards": 4.1
   },
   {
     "home_team": "FSV Mainz 05",
@@ -865,7 +865,7 @@
     "away_is_tired": false,
     "components": {
       "shots": {
-        "home_form": 13.0,
+        "home_form": 12.857142857142858,
         "away_form": 14.125,
         "home_form_n": 9,
         "away_form_n": 10,
@@ -1198,7 +1198,7 @@
         "is_referee_boosted": true
       },
       "corners": {
-        "home_form": 4.285714285714286,
+        "home_form": 4.142857142857143,
         "away_form": 8.375,
         "home_form_n": 9,
         "away_form_n": 10,
