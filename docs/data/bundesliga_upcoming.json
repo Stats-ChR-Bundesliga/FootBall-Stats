@@ -154,13 +154,13 @@
     "elo_trust": 1.0,
     "is_derby": false,
     "derby_name": null,
-    "home_rest_days": 6,
+    "home_rest_days": 3,
     "away_rest_days": 7,
-    "home_is_tired": false,
+    "home_is_tired": true,
     "away_is_tired": false,
     "components": {
       "shots": {
-        "home_form": 14.875,
+        "home_form": 14.125,
         "away_form": 18.375,
         "home_form_n": 10,
         "away_form_n": 10,
@@ -177,7 +177,7 @@
         "is_referee_boosted": false
       },
       "shots_on_target": {
-        "home_form": 5.0,
+        "home_form": 4.625,
         "away_form": 7.0,
         "home_form_n": 10,
         "away_form_n": 10,
@@ -194,7 +194,7 @@
         "is_referee_boosted": false
       },
       "fouls": {
-        "home_form": 10.25,
+        "home_form": 10.125,
         "away_form": 9.375,
         "home_form_n": 10,
         "away_form_n": 10,
@@ -211,9 +211,9 @@
         "is_referee_boosted": true
       },
       "corners": {
-        "home_form": 4.875,
+        "home_form": 4.285714285714286,
         "away_form": 5.125,
-        "home_form_n": 10,
+        "home_form_n": 9,
         "away_form_n": 10,
         "home_own": 6.513513513513513,
         "away_own": 4.52054794520548,
@@ -262,24 +262,24 @@
         "is_referee_boosted": true
       }
     },
-    "home_shots": 19.2,
+    "home_shots": 17.0,
     "away_shots": 11.2,
-    "total_shots": 30.4,
-    "home_shots_on_target": 6.8,
+    "total_shots": 28.2,
+    "home_shots_on_target": 5.9,
     "away_shots_on_target": 4.0,
-    "total_shots_on_target": 10.8,
-    "home_fouls": 10.3,
+    "total_shots_on_target": 9.9,
+    "home_fouls": 11.2,
     "away_fouls": 12.5,
-    "total_fouls": 22.8,
-    "home_corners": 6.6,
+    "total_fouls": 23.7,
+    "home_corners": 5.7,
     "away_corners": 3.5,
-    "total_corners": 10.1,
+    "total_corners": 9.2,
     "home_offside": 2.0469667318982387,
     "away_offside": 1.7425636007827787,
     "total_offside": 3.8,
-    "home_yellow_cards": 1.5,
+    "home_yellow_cards": 1.6,
     "away_yellow_cards": 2.7,
-    "total_yellow_cards": 4.2
+    "total_yellow_cards": 4.3
   },
   {
     "home_team": "VfB Stuttgart",
@@ -295,13 +295,13 @@
     "elo_trust": 1.0,
     "is_derby": false,
     "derby_name": null,
-    "home_rest_days": 6,
+    "home_rest_days": 3,
     "away_rest_days": 7,
-    "home_is_tired": false,
+    "home_is_tired": true,
     "away_is_tired": false,
     "components": {
       "shots": {
-        "home_form": 16.25,
+        "home_form": 16.0,
         "away_form": 11.714285714285714,
         "home_form_n": 10,
         "away_form_n": 9,
@@ -318,7 +318,7 @@
         "is_referee_boosted": false
       },
       "shots_on_target": {
-        "home_form": 5.0,
+        "home_form": 4.625,
         "away_form": 3.0,
         "home_form_n": 10,
         "away_form_n": 9,
@@ -335,7 +335,7 @@
         "is_referee_boosted": false
       },
       "fouls": {
-        "home_form": 11.25,
+        "home_form": 10.875,
         "away_form": 12.142857142857142,
         "home_form_n": 10,
         "away_form_n": 9,
@@ -352,9 +352,9 @@
         "is_referee_boosted": true
       },
       "corners": {
-        "home_form": 5.5,
+        "home_form": 5.428571428571429,
         "away_form": 3.2857142857142856,
-        "home_form_n": 10,
+        "home_form_n": 9,
         "away_form_n": 9,
         "home_own": 5.72972972972973,
         "away_own": 4.260273972602739,
@@ -369,7 +369,7 @@
         "is_referee_boosted": false
       },
       "offside": {
-        "home_form": 1.4285714285714286,
+        "home_form": 1.2857142857142858,
         "away_form": 1.7142857142857142,
         "home_form_n": 9,
         "away_form_n": 9,
@@ -386,7 +386,7 @@
         "is_referee_boosted": false
       },
       "yellow_cards": {
-        "home_form": 2.0,
+        "home_form": 1.75,
         "away_form": 2.4285714285714284,
         "home_form_n": 10,
         "away_form_n": 9,
@@ -403,24 +403,24 @@
         "is_referee_boosted": true
       }
     },
-    "home_shots": 18.4,
+    "home_shots": 16.4,
     "away_shots": 8.8,
-    "total_shots": 27.2,
-    "home_shots_on_target": 6.1,
+    "total_shots": 25.2,
+    "home_shots_on_target": 5.3,
     "away_shots_on_target": 2.6,
-    "total_shots_on_target": 8.7,
-    "home_fouls": 10.3,
+    "total_shots_on_target": 7.9,
+    "home_fouls": 11.2,
     "away_fouls": 14.2,
-    "total_fouls": 24.5,
-    "home_corners": 6.3,
+    "total_fouls": 25.4,
+    "home_corners": 5.7,
     "away_corners": 3.0,
-    "total_corners": 9.3,
-    "home_offside": 1.707877537776954,
+    "total_corners": 8.7,
+    "home_offside": 1.636448966348382,
     "away_offside": 1.8174770557152125,
     "total_offside": 3.5,
-    "home_yellow_cards": 1.9,
+    "home_yellow_cards": 2.0,
     "away_yellow_cards": 3.0,
-    "total_yellow_cards": 4.9
+    "total_yellow_cards": 5.0
   },
   {
     "home_team": "SC Paderborn 07",
@@ -578,13 +578,13 @@
     "is_derby": false,
     "derby_name": null,
     "home_rest_days": 7,
-    "away_rest_days": 7,
+    "away_rest_days": 4,
     "home_is_tired": false,
     "away_is_tired": false,
     "components": {
       "shots": {
         "home_form": 12.75,
-        "away_form": 16.714285714285715,
+        "away_form": 18.714285714285715,
         "home_form_n": 10,
         "away_form_n": 9,
         "home_own": 15.105263157894736,
@@ -601,7 +601,7 @@
       },
       "shots_on_target": {
         "home_form": 4.5,
-        "away_form": 7.0,
+        "away_form": 7.142857142857143,
         "home_form_n": 10,
         "away_form_n": 9,
         "home_own": 5.333333333333333,
@@ -618,7 +618,7 @@
       },
       "fouls": {
         "home_form": 8.75,
-        "away_form": 12.0,
+        "away_form": 12.857142857142858,
         "home_form_n": 10,
         "away_form_n": 9,
         "home_own": 10.526315789473685,
@@ -635,7 +635,7 @@
       },
       "corners": {
         "home_form": 4.125,
-        "away_form": 6.714285714285714,
+        "away_form": 6.428571428571429,
         "home_form_n": 10,
         "away_form_n": 9,
         "home_own": 6.052631578947368,
@@ -685,18 +685,18 @@
         "is_referee_boosted": true
       }
     },
-    "home_shots": 11.9,
-    "away_shots": 16.6,
-    "total_shots": 28.5,
+    "home_shots": 12.1,
+    "away_shots": 17.5,
+    "total_shots": 29.6,
     "home_shots_on_target": 4.2,
-    "away_shots_on_target": 6.3,
-    "total_shots_on_target": 10.5,
+    "away_shots_on_target": 6.4,
+    "total_shots_on_target": 10.6,
     "home_fouls": 10.9,
-    "away_fouls": 11.5,
-    "total_fouls": 22.4,
+    "away_fouls": 12.0,
+    "total_fouls": 22.9,
     "home_corners": 4.3,
-    "away_corners": 6.2,
-    "total_corners": 10.5,
+    "away_corners": 6.1,
+    "total_corners": 10.4,
     "home_offside": 1.7855902777777777,
     "away_offside": 1.9693700396825398,
     "total_offside": 3.8,
@@ -1001,13 +1001,13 @@
     "is_derby": false,
     "derby_name": null,
     "home_rest_days": 8,
-    "away_rest_days": 9,
+    "away_rest_days": 5,
     "home_is_tired": false,
     "away_is_tired": false,
     "components": {
       "shots": {
         "home_form": 16.125,
-        "away_form": 19.5,
+        "away_form": 20.25,
         "home_form_n": 10,
         "away_form_n": 10,
         "home_own": 15.41891891891892,
@@ -1041,7 +1041,7 @@
       },
       "fouls": {
         "home_form": 13.0,
-        "away_form": 7.75,
+        "away_form": 7.125,
         "home_form_n": 10,
         "away_form_n": 10,
         "home_own": 12.054054054054054,
@@ -1058,7 +1058,7 @@
       },
       "corners": {
         "home_form": 6.75,
-        "away_form": 5.25,
+        "away_form": 5.5,
         "home_form_n": 10,
         "away_form_n": 10,
         "home_own": 5.743243243243243,
@@ -1092,7 +1092,7 @@
       },
       "yellow_cards": {
         "home_form": 1.625,
-        "away_form": 1.375,
+        "away_form": 1.25,
         "home_form_n": 10,
         "away_form_n": 10,
         "home_own": 2.0985915492957745,
@@ -1108,18 +1108,18 @@
         "is_referee_boosted": true
       }
     },
-    "home_shots": 11.1,
-    "away_shots": 21.3,
-    "total_shots": 32.4,
+    "home_shots": 11.2,
+    "away_shots": 21.6,
+    "total_shots": 32.8,
     "home_shots_on_target": 3.6,
     "away_shots_on_target": 7.4,
     "total_shots_on_target": 11.0,
     "home_fouls": 14.5,
-    "away_fouls": 8.7,
-    "total_fouls": 23.2,
+    "away_fouls": 8.4,
+    "total_fouls": 22.9,
     "home_corners": 4.3,
-    "away_corners": 6.8,
-    "total_corners": 11.1,
+    "away_corners": 7.0,
+    "total_corners": 11.3,
     "home_offside": 2.0485397640791474,
     "away_offside": 2.097103310502283,
     "total_offside": 4.1,
