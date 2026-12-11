@@ -1,67 +1,37 @@
 {
   "summary": {
     "shots": {
-      "samples": 81,
-      "mean_absolute_error": 6.53,
-      "bias": -2.03
+      "samples": 82,
+      "mean_absolute_error": 6.48,
+      "bias": -1.97
     },
     "shots_on_target": {
-      "samples": 81,
-      "mean_absolute_error": 3.37,
-      "bias": -0.23
+      "samples": 82,
+      "mean_absolute_error": 3.35,
+      "bias": -0.25
     },
     "fouls": {
-      "samples": 81,
-      "mean_absolute_error": 3.97,
-      "bias": 2.06
+      "samples": 82,
+      "mean_absolute_error": 4.0,
+      "bias": 1.95
     },
     "corners": {
-      "samples": 81,
-      "mean_absolute_error": 2.6,
+      "samples": 82,
+      "mean_absolute_error": 2.57,
       "bias": 0.17
     },
     "offside": {
-      "samples": 80,
-      "mean_absolute_error": 1.62,
-      "bias": 0.0
+      "samples": 81,
+      "mean_absolute_error": 1.63,
+      "bias": 0.03
     },
     "yellow_cards": {
-      "samples": 81,
-      "mean_absolute_error": 1.48,
-      "bias": 0.88
+      "samples": 82,
+      "mean_absolute_error": 1.47,
+      "bias": 0.87
     }
   },
   "recent": [
-    {
-      "home_team": "FC Augsburg",
-      "away_team": "FSV Mainz 05",
-      "date": "2026-11-22",
-      "predicted": {
-        "shots": 28.0,
-        "shots_on_target": 10.5,
-        "fouls": 23.4,
-        "corners": 9.1,
-        "offside": 3.7,
-        "yellow_cards": 4.2
-      },
-      "resolved": true,
-      "actual": {
-        "shots": 29.0,
-        "shots_on_target": 13.0,
-        "fouls": 22.0,
-        "corners": 6.0,
-        "offside": 4.0,
-        "yellow_cards": 2.0
-      },
-      "errors": {
-        "shots": -1.0,
-        "shots_on_target": -2.5,
-        "fouls": 1.4,
-        "corners": 3.1,
-        "offside": -0.3,
-        "yellow_cards": 2.2
-      }
-    },
     {
       "home_team": "Werder Bremen",
       "away_team": "Hamburger SV",
@@ -630,6 +600,36 @@
         "corners": -2.4,
         "offside": -1.0,
         "yellow_cards": 0.0
+      }
+    },
+    {
+      "home_team": "Hamburger SV",
+      "away_team": "FC Schalke 04",
+      "date": "2026-12-11",
+      "predicted": {
+        "shots": 25.5,
+        "shots_on_target": 8.0,
+        "fouls": 24.7,
+        "corners": 8.8,
+        "offside": 3.5,
+        "yellow_cards": 4.5
+      },
+      "resolved": true,
+      "actual": {
+        "shots": 23.0,
+        "shots_on_target": 10.0,
+        "fouls": 31.0,
+        "corners": 8.0,
+        "offside": 1.0,
+        "yellow_cards": 4.0
+      },
+      "errors": {
+        "shots": 2.5,
+        "shots_on_target": -2.0,
+        "fouls": -6.3,
+        "corners": 0.8,
+        "offside": 2.5,
+        "yellow_cards": 0.5
       }
     }
   ]

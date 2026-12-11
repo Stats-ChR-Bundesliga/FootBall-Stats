@@ -91,13 +91,13 @@
   },
   {
     "team": "FC Schalke 04",
-    "corners": 4.5,
-    "fouls": 11.8,
+    "corners": 4.4,
+    "fouls": 12.0,
     "offside": 2.1,
-    "shots": 12.4,
-    "shots_on_target": 3.8,
+    "shots": 12.3,
+    "shots_on_target": 3.7,
     "yellow_cards": 1.9,
-    "matches": 46
+    "matches": 47
   },
   {
     "team": "FC St. Pauli",
@@ -133,11 +133,11 @@
     "team": "Hamburger SV",
     "corners": 3.9,
     "fouls": 12.1,
-    "offside": 1.8,
-    "shots": 12.1,
-    "shots_on_target": 4.3,
+    "offside": 1.7,
+    "shots": 12.2,
+    "shots_on_target": 4.4,
     "yellow_cards": 2.2,
-    "matches": 48
+    "matches": 49
   },
   {
     "team": "Hertha Berlin",

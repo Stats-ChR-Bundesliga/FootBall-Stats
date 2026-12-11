@@ -2439,7 +2439,23 @@
       "offside": 3.5,
       "yellow_cards": 4.5
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 23.0,
+      "shots_on_target": 10.0,
+      "fouls": 31.0,
+      "corners": 8.0,
+      "offside": 1.0,
+      "yellow_cards": 4.0
+    },
+    "errors": {
+      "shots": 2.5,
+      "shots_on_target": -2.0,
+      "fouls": -6.3,
+      "corners": 0.8,
+      "offside": 2.5,
+      "yellow_cards": 0.5
+    }
   },
   {
     "home_team": "Borussia Dortmund",
