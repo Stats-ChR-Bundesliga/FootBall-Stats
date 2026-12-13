@@ -21,31 +21,31 @@
   },
   {
     "team": "1899 Hoffenheim",
-    "corners": 5.5,
-    "fouls": 12.1,
+    "corners": 5.4,
+    "fouls": 11.6,
     "offside": 2.1,
-    "shots": 16.4,
+    "shots": 16.2,
     "shots_on_target": 4.6,
-    "yellow_cards": 0.9,
+    "yellow_cards": 1.2,
     "matches": 10
   },
   {
     "team": "Bayer Leverkusen",
-    "corners": 7.6,
-    "fouls": 10.1,
+    "corners": 6.6,
+    "fouls": 9.6,
     "offside": 0.9,
-    "shots": 19.5,
+    "shots": 18.4,
     "shots_on_target": 7.0,
     "yellow_cards": 1.6,
     "matches": 10
   },
   {
     "team": "Bayern München",
-    "corners": 7.2,
-    "fouls": 8.8,
-    "offside": 2.2,
-    "shots": 23.2,
-    "shots_on_target": 7.9,
+    "corners": 6.6,
+    "fouls": 8.6,
+    "offside": 2.4,
+    "shots": 21.1,
+    "shots_on_target": 7.4,
     "yellow_cards": 0.9,
     "matches": 10
   },
@@ -111,12 +111,12 @@
   },
   {
     "team": "FSV Mainz 05",
-    "corners": 4.8,
-    "fouls": 12.9,
+    "corners": 5.0,
+    "fouls": 13.4,
     "offside": 2.5,
-    "shots": 14.6,
-    "shots_on_target": 5.4,
-    "yellow_cards": 1.9,
+    "shots": 13.8,
+    "shots_on_target": 5.5,
+    "yellow_cards": 2.4,
     "matches": 10
   },
   {
@@ -171,10 +171,10 @@
   },
   {
     "team": "SC Freiburg",
-    "corners": 4.2,
-    "fouls": 9.8,
+    "corners": 3.9,
+    "fouls": 9.5,
     "offside": 1.2,
-    "shots": 14.1,
+    "shots": 13.4,
     "shots_on_target": 4.8,
     "yellow_cards": 2.1,
     "matches": 10
@@ -251,11 +251,11 @@
   },
   {
     "team": "Werder Bremen",
-    "corners": 4.2,
-    "fouls": 10.2,
-    "offside": 1.5,
-    "shots": 17.0,
-    "shots_on_target": 6.5,
+    "corners": 4.0,
+    "fouls": 9.9,
+    "offside": 1.4,
+    "shots": 16.6,
+    "shots_on_target": 6.4,
     "yellow_cards": 1.8,
     "matches": 10
   }
