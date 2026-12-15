@@ -245,7 +245,7 @@
         "is_referee_boosted": false
       },
       "yellow_cards": {
-        "home_form": 2.25,
+        "home_form": 2.375,
         "away_form": 1.875,
         "home_form_n": 10,
         "away_form_n": 10,
@@ -277,9 +277,9 @@
     "home_offside": 2.2719192406692406,
     "away_offside": 1.851445195195195,
     "total_offside": 4.1,
-    "home_yellow_cards": 2.1,
+    "home_yellow_cards": 2.2,
     "away_yellow_cards": 2.7,
-    "total_yellow_cards": 4.8
+    "total_yellow_cards": 4.9
   },
   {
     "home_team": "Bayer Leverkusen",
@@ -459,7 +459,7 @@
         "is_referee_boosted": false
       },
       "shots_on_target": {
-        "home_form": 7.125,
+        "home_form": 7.0,
         "away_form": 4.571428571428571,
         "home_form_n": 10,
         "away_form_n": 9,
@@ -547,9 +547,9 @@
     "home_shots": 19.5,
     "away_shots": 10.4,
     "total_shots": 29.9,
-    "home_shots_on_target": 7.0,
+    "home_shots_on_target": 6.9,
     "away_shots_on_target": 3.2,
-    "total_shots_on_target": 10.2,
+    "total_shots_on_target": 10.1,
     "home_fouls": 10.0,
     "away_fouls": 12.4,
     "total_fouls": 22.4,
@@ -865,7 +865,7 @@
     "away_is_tired": false,
     "components": {
       "shots": {
-        "home_form": 13.0,
+        "home_form": 13.125,
         "away_form": 16.875,
         "home_form_n": 10,
         "away_form_n": 10,
@@ -1091,7 +1091,7 @@
         "is_referee_boosted": false
       },
       "yellow_cards": {
-        "home_form": 2.5714285714285716,
+        "home_form": 2.7142857142857144,
         "away_form": 1.25,
         "home_form_n": 9,
         "away_form_n": 10,
@@ -1123,9 +1123,9 @@
     "home_offside": 1.843377976190476,
     "away_offside": 1.9631696428571426,
     "total_offside": 3.8,
-    "home_yellow_cards": 2.3,
+    "home_yellow_cards": 2.4,
     "away_yellow_cards": 1.7,
-    "total_yellow_cards": 4.0
+    "total_yellow_cards": 4.1
   },
   {
     "home_team": "FC Schalke 04",
@@ -1233,7 +1233,7 @@
       },
       "yellow_cards": {
         "home_form": 1.875,
-        "away_form": 2.0,
+        "away_form": 2.2857142857142856,
         "home_form_n": 10,
         "away_form_n": 9,
         "home_own": 1.9772727272727273,
@@ -1265,7 +1265,7 @@
     "away_offside": 1.6132963320463323,
     "total_offside": 3.5,
     "home_yellow_cards": 2.1,
-    "away_yellow_cards": 2.0,
-    "total_yellow_cards": 4.1
+    "away_yellow_cards": 2.1,
+    "total_yellow_cards": 4.2
   }
 ]
