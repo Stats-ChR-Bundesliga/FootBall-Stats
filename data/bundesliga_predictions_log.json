@@ -2737,7 +2737,23 @@
       "offside": 4.1,
       "yellow_cards": 4.8
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 29.0,
+      "shots_on_target": 10.0,
+      "fouls": 18.0,
+      "corners": 14.0,
+      "offside": 2.0,
+      "yellow_cards": 4.0
+    },
+    "errors": {
+      "shots": -3.6,
+      "shots_on_target": -0.8,
+      "fouls": 5.7,
+      "corners": -4.3,
+      "offside": 2.1,
+      "yellow_cards": 0.8
+    }
   },
   {
     "home_team": "Bayer Leverkusen",
@@ -2751,7 +2767,23 @@
       "offside": 3.1,
       "yellow_cards": 4.9
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 31.0,
+      "shots_on_target": 10.0,
+      "fouls": 15.0,
+      "corners": 12.0,
+      "offside": 1.0,
+      "yellow_cards": 3.0
+    },
+    "errors": {
+      "shots": 0.7,
+      "shots_on_target": 1.3,
+      "fouls": 7.5,
+      "corners": 0.8,
+      "offside": 2.1,
+      "yellow_cards": 1.9
+    }
   },
   {
     "home_team": "FC Augsburg",
@@ -2765,7 +2797,23 @@
       "offside": 2.9,
       "yellow_cards": 3.8
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 26.0,
+      "shots_on_target": 13.0,
+      "fouls": 17.0,
+      "corners": 6.0,
+      "offside": 4.0,
+      "yellow_cards": 2.0
+    },
+    "errors": {
+      "shots": 3.9,
+      "shots_on_target": -2.8,
+      "fouls": 5.4,
+      "corners": 3.2,
+      "offside": -1.1,
+      "yellow_cards": 1.8
+    }
   },
   {
     "home_team": "SV Elversberg",
@@ -2779,7 +2827,23 @@
       "offside": 3.0,
       "yellow_cards": 3.8
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 24.0,
+      "shots_on_target": 10.0,
+      "fouls": 24.0,
+      "corners": 12.0,
+      "offside": 6.0,
+      "yellow_cards": 5.5
+    },
+    "errors": {
+      "shots": 5.4,
+      "shots_on_target": -0.2,
+      "fouls": -0.4,
+      "corners": -1.5,
+      "offside": -3.0,
+      "yellow_cards": -1.7
+    }
   },
   {
     "home_team": "RB Leipzig",
@@ -2793,7 +2857,23 @@
       "offside": 3.8,
       "yellow_cards": 3.8
     },
-    "resolved": false
+    "resolved": true,
+    "actual": {
+      "shots": 32.0,
+      "shots_on_target": 8.0,
+      "fouls": 23.0,
+      "corners": 10.0,
+      "offside": 3.0,
+      "yellow_cards": 2.0
+    },
+    "errors": {
+      "shots": -1.1,
+      "shots_on_target": 3.2,
+      "fouls": -0.6,
+      "corners": 1.0,
+      "offside": 0.8,
+      "yellow_cards": 1.8
+    }
   },
   {
     "home_team": "SC Freiburg",
