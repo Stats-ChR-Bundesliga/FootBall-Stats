@@ -27,7 +27,7 @@
     "shots": 13.5,
     "shots_on_target": 4.7,
     "yellow_cards": 2.3,
-    "matches": 149
+    "matches": 150
   },
   {
     "team": "Bayer Leverkusen",
@@ -62,12 +62,12 @@
   {
     "team": "Borussia Mönchengladbach",
     "corners": 4.5,
-    "fouls": 10.4,
+    "fouls": 10.5,
     "offside": 1.9,
     "shots": 12.6,
     "shots_on_target": 4.7,
     "yellow_cards": 1.9,
-    "matches": 149
+    "matches": 150
   },
   {
     "team": "Eintracht Frankfurt",
@@ -91,13 +91,13 @@
   },
   {
     "team": "FC Schalke 04",
-    "corners": 4.4,
+    "corners": 4.5,
     "fouls": 12.0,
     "offside": 2.1,
     "shots": 12.3,
-    "shots_on_target": 3.7,
+    "shots_on_target": 3.8,
     "yellow_cards": 1.9,
-    "matches": 47
+    "matches": 48
   },
   {
     "team": "FC St. Pauli",
@@ -174,10 +174,10 @@
     "corners": 4.0,
     "fouls": 10.2,
     "offside": 1.8,
-    "shots": 12.3,
-    "shots_on_target": 4.5,
+    "shots": 12.4,
+    "shots_on_target": 4.6,
     "yellow_cards": 1.7,
-    "matches": 149
+    "matches": 150
   },
   {
     "team": "SC Paderborn 07",
@@ -217,7 +217,7 @@
     "shots": 11.9,
     "shots_on_target": 3.8,
     "yellow_cards": 2.1,
-    "matches": 149
+    "matches": 150
   },
   {
     "team": "VfB Stuttgart",
@@ -227,7 +227,7 @@
     "shots": 14.8,
     "shots_on_target": 5.6,
     "yellow_cards": 2.0,
-    "matches": 151
+    "matches": 152
   },
   {
     "team": "VfL Bochum",
